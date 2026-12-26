@@ -1,0 +1,5 @@
+packages = ["nx.git", "nx.curl", "nx.jq", "nx.ripgrep"]
+
+[inputs]
+nx = "github:fzakaria/nixpkgs-multiverse"
+rn = "github:RogerNavelsaker/nixpkgs"
